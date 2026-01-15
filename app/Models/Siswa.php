@@ -6,5 +6,11 @@ use Illuminate\Database\Eloquent\Model;
 
 class Siswa extends Model
 {
-    //
+    protected $table = 'siswas';
+    protected $fillable = [
+        'nisn',
+        'nama_siswa',
+        'jenis_kelamin',
+        'kelas_id'
+    ];
 }
